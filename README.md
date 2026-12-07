@@ -1,11 +1,12 @@
 # Model Bundle / Projeto Ferrugem
 
 ## Observaçoes
-Projeto teve duas frentes uma tocada pelo Cristiano Kemmer, ele que organizou o banco do Consorcio, o tratamento inicial dos dados e implementação do baseline do beruski , além da versão inicial usando ML.
-A segundo pelo Marcos Pretti, os dados foram serializados temporalmente (o termo augmentation é utilizado no source), e então foi desenvolvido os modelos de ML incluindo o hibrido.
-O repositorio foi se tornando muito grande e com muitas funçoes e os dados inicialmente usados de precipitação estavam incorretos. Por conta disso foi tudo movido para o banco no servidor do CIA-Agro, e existe dags para acesso aos dados de precipitação criadas pelo João Ferraz. as instacias podem ser acessadas e requisitadas via API a partir da propria URL do site do consorcio.
+Projeto teve duas frentes, uma tocada pelo Cristiano Kemmer, que organizou o banco do Consórcio, o tratamento inicial dos dados e a implementação do baseline do Beruski , além da versão inicial usando ML.
+A segunda foi tocada pelo Marcos Pretti; os dados foram serializados temporalmente (o termo augmentation é utilizado no source), e então foram desenvolvidos os modelos de ML, incluindo o híbrido.
+O repositório foi se tornando muito grande e com muitas funções e os dados inicialmente usados de precipitação estavam incorretos. Por conta disso, foi tudo movido para o banco no servidor do CIA-Agro, e existem Dags para acesso aos dados de precipitação criadas pelo João Ferraz. As instâncias podem ser acessadas e requisitadas via API a partir da própria URL do site do consórcio.
 
-A partir desse ponto o modelo ficara salvo num repositorio a parte do Marcos Vinicius Pretti (eppou no github) e a versão feita para o app mapas ficara com o Eduardo
+A partir desse ponto, o modelo ficará salvo num repositório à parte do Marcos Vinicius Pretti (eppou no github https://github.com/eppou/ASR-TimeNet) e a versão feita para o app mapas ficará no repositório  do Eduardo https://github.com/EduardoCTWN/PredicaoFerrugem.
+A partir daqui, deixo o repositório como fonte histórica.
 
 ## Executar o projeto
 1. Instalar o [Poetry](https://python-poetry.org)
