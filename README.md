@@ -1,4 +1,11 @@
-# Model Bundle
+# Model Bundle / Projeto Ferrugem
+
+## Observaçoes
+Projeto teve duas frentes uma tocada pelo Cristiano Kemmer, ele que organizou o banco do Consorcio, o tratamento inicial dos dados e implementação do baseline do beruski , além da versão inicial usando ML.
+A segundo pelo Marcos Pretti, os dados foram serializados temporalmente (o termo augmentation é utilizado no source), e então foi desenvolvido os modelos de ML incluindo o hibrido.
+O repositorio foi se tornando muito grande e com muitas funçoes e os dados inicialmente usados de precipitação estavam incorretos. Por conta disso foi tudo movido para o banco no servidor do CIA-Agro, e existe dags para acesso aos dados de precipitação criadas pelo João Ferraz. as instacias podem ser acessadas e requisitadas via API a partir da propria URL do site do consorcio.
+
+A partir desse ponto o modelo ficara salvo num repositorio a parte do Marcos Vinicius Pretti (eppou no github) e a versão feita para o app mapas ficara com o Eduardo
 
 ## Executar o projeto
 1. Instalar o [Poetry](https://python-poetry.org)
